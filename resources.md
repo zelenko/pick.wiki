@@ -6,5 +6,6 @@ Welcome to the rocket-universe-basic wiki!
 * [First Steps in Administering UniVerse](http://www.mvdeveloper.com/public/files/First%20steps%20in%20UniVerse%20administration.pdf)
 * http://www.mannyneira.com/universe/ Good old course
 * [Administering UniVerse on UNIX Platforms](http://docs.rocketsoftware.com/nxt/gateway.dll/RKBnew20%2Funiverse%2Fprevious%20versions%2Fv11.2.3%2Funiverse_unixplatformsadminguide_v1123.pdf)
-* [Rocket UniVerse Guide for Pick Users](http://docs.rocketsoftware.com/nxt/gateway.dll/RKBnew20%2Funiverse%2Fprevious%20versions%2Fv11.2.3%2Funiverse_pickuserguide_v1123.pdf)
+* [Rocket UniVerse Guide for Pick Users](http://docs.rocketsoftware.com/nxt/gateway.dll/RKBnew20%2Funiverse%2Fprevious%20versions%2Fv11.2.3%2Funiverse_pickuserguide_v1123.pdf) Published in April
+ 2014
 * [calling a Universe program](http://www.unix.com/unix-for-advanced-and-expert-users/101129-calling-universe-program.html)

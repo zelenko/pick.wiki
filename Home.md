@@ -15,4 +15,4 @@
 
 | [![twitter/vzelenko](https://avatars0.githubusercontent.com/u/30665185?v=4&s=50)](https://twitter.com/vzelenko "Follow @vzelenko on Twitter") |
 |---|
-| [Vasil Zelenko](https://zelenko.github.io/) |
+| [Zelenko](https://zelenko.github.io/) |

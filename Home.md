@@ -4,8 +4,8 @@
 | :---- | :---- |
 | http://www.unibasic.com/software/documentation/ | (Look for UniBasic section) |
 | [uniBasic Reference Guide](http://www.unibasic.com/wp-content/software_docs/unibasic/unibasic_9_3_reference_manual.pdf) | Published in 2016 |
-| [First Steps in Administering UniVerse](http://www.mvdeveloper.com/public/files/First%20steps%20in%20UniVerse%20administration.pdf) |  |
-| http://www.mannyneira.com/universe/ | Good old course |
-| [Administering UniVerse on UNIX Platforms](http://docs.rocketsoftware.com/nxt/gateway.dll/RKBnew20%2Funiverse%2Fprevious%20versions%2Fv11.2.3%2Funiverse_unixplatformsadminguide_v1123.pdf) |  |
+| [First Steps in Administering UniVerse](http://www.mvdeveloper.com/public/files/First%20steps%20in%20UniVerse%20administration.pdf) | by Brian Leach |
+| [mannyneira.com/universe](http://www.mannyneira.com/universe/index.html?news) | This site was originally launched in 2006.  It has some good info on UniVerse. |
+| [Administering UniVerse on UNIX Platforms](http://docs.rocketsoftware.com/nxt/gateway.dll/RKBnew20%2Funiverse%2Fprevious%20versions%2Fv11.2.3%2Funiverse_unixplatformsadminguide_v1123.pdf) | Admin Guide for UniVerse version 11.2.3.  It was published by Rocket Software, Inc in April 2014. |
 | [Rocket UniVerse Guide for Pick Users](http://docs.rocketsoftware.com/nxt/gateway.dll/RKBnew20%2Funiverse%2Fprevious%20versions%2Fv11.2.3%2Funiverse_pickuserguide_v1123.pdf) | Published in April 2014 |
 | [Calling a Universe program](http://www.unix.com/unix-for-advanced-and-expert-users/101129-calling-universe-program.html) | Forum |
